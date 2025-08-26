@@ -22,6 +22,10 @@ $('.slideshow').slideshow({
   'speed': 300
 });
 ```
+###  Custom values Specifying
+```js
+$('#slideshow').slideshow({ timeout: 2000, speed: 800 });
+```
 
 ### Multiple slideshows in one go
 
